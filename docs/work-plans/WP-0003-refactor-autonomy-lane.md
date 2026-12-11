@@ -26,15 +26,15 @@ human approval overhead.
 2. Implement canonical policy and synchronize all affected contract surfaces.
 3. Review effective behavior across supported agents and validate document/CI
    references.
-4. Record final status and verification; leave delivery actions to a separate
-   explicit request.
+4. Record final status and same-context process review after merge and final
+   CI; keep delivery evidence in the trace and PR.
 
 ## Current Next Issue
 
 - Issue: LISS-0030
-- Reason it remains in progress: corrected policy diff is accepted; authorized
-  delivery (commit, PR, CI, merge) is in progress.
-- Adjudicator approval needed: none for the requested delivery sequence.
+- Reason it remains in progress: PR #45 is open; a follow-up contract mirror
+  correction and final CI run are required before merge.
+- Adjudicator approval needed: none for the already authorized delivery sequence.
 
 ## Risks
 

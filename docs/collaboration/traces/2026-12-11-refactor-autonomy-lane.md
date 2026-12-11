@@ -47,7 +47,8 @@
 - Variance reason: N/A
 - Scope: design and implementation of LISS-0030 process contract
 - Result: policy and contract updates implemented; corrected diff accepted by the
-  Adjudicator on 2026-12-11; worktree remains uncommitted. Review request: `docs/collaboration/reviews/2026-12-11-refactor-autonomy-lane-adjudicator-review-request.md`
+  Adjudicator on 2026-12-11. Commit `05c4e95` pushed and draft PR #45 opened;
+  initial CI started. A duplicate “about” in the mirror was caught in diff review. Review request: `docs/collaboration/reviews/2026-12-11-refactor-autonomy-lane-adjudicator-review-request.md`
 - Attempt boundary: first execution
 - Notes: used existing model/tool capability classes; no new model identifier.
 
@@ -81,7 +82,7 @@
 
 ## Next Safe Action
 
-- Run the repository regression suite, commit the reviewed scope, push/update the PR, verify CI, then merge.
+- Correct the mirror wording and status records, commit/push the follow-up, verify final PR CI, then merge.
 
 ## Notes
 

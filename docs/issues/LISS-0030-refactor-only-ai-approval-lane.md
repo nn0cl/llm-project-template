@@ -106,8 +106,9 @@ exceptions and below-300 splits when they reduce cognitive load.
 
 ## Verification
 
-- Awaiting explicit Adjudicator review of the completed contract/ADR diff.
-- Static consistency and document checks are recorded in the Adjudicator review request `docs/collaboration/reviews/2026-12-11-refactor-autonomy-lane-adjudicator-review-request.md`.
+- Adjudicator accepted the corrected contract/ADR diff on 2026-12-11.
+- Local template regression: 40/40 passed on base SHA `6bdb8f09c081f9192036a533addfe666efe8ad8b`, dirty tree, macOS 27.2.1 arm64, Python 3.15.2 (focused, not all-blocking).
+- Commit `05c4e95e590ad7f7f73b110cf14b381433b23360` pushed; PR #45 draft CI was running when a mirror typo was found. A follow-up commit and final CI are pending.
 
 ## Process Review
 

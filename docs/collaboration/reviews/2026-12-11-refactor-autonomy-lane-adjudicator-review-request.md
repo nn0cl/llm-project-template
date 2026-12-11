@@ -3,7 +3,7 @@
 ## Review Target
 
 - Artifact: ADR 0020 and the refactor-only AI approval lane contract diff
-- Current phase: process-only; corrected policy diff accepted, worktree remains uncommitted
+- Current phase at review time: process-only; corrected policy diff accepted before delivery
 - Requested approval: accept or request corrections to this concrete template policy change
 - Approval type: architecture / agent operating contract
 - Approved scope: enable task-local AI review and recording of the existing phase and implementation decisions for one human-authorized, behavior-preserving source-structure refactor; keep LISS granularity and correction units
@@ -57,14 +57,14 @@ indirection. The current LISS granularity and correction units are preserved.
 - [x] Approved
 - [ ] Approved with comments
 - [ ] Rejected
-- Decision notes: Adjudicator accepted the corrected diff on 2026-12-11, including the approximately 300-line target and responsibility-based splits below 300. No commit or external delivery was authorized.
+- Decision notes: Adjudicator accepted the corrected diff on 2026-12-11, including the approximately 300-line target and responsibility-based splits below 300. At that review point, no commit or external delivery had yet been authorized; a later message authorized commit, PR/CI, and merge.
 
 ## Verification Evidence
 
 - Base commit: `6bdb8f09c081f9192036a533addfe666efe8ad8b`
 - Worktree state: dirty, dedicated branch
-- Static checks: pending final run
-- Application/regression test suites: not run; this is a process/documentation-only change and no test run was requested.
+- Static checks: passed on corrected pre-commit worktree (35 changed paths).
+- Local template regression: 40/40 passed on the base SHA with dirty worktree; final all-blocking CI is tracked on PR #45.
 - Same-context AI review: not claimed. `docs/collaboration/prompt-instruction-change-control.md` requires explicit Adjudicator review of contract changes, and `.agents/skills/same-context-review/SKILL.md` directs contract/ADR changes back to the Adjudicator.
 
 ## Changed Files
@@ -73,4 +73,4 @@ See the linked LISS-0030 work plan and current branch diff; no product source fi
 
 ## Next Safe Action
 
-The corrected diff was accepted by the Adjudicator. The worktree is left uncommitted; no external delivery action was requested.
+The corrected diff was accepted by the Adjudicator. Subsequent delivery authorization is recorded in LISS-0030 and the work trace.

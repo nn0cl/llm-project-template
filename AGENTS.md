@@ -122,7 +122,7 @@ return to the human for behavior/API changes, weakened tests, deletion or
 legacy-retirement decisions, new architecture/technology choices, unknown
 consumers, unexplained verification failures, unavailable required review, or
 scope amendments. This grants no push, PR, or merge authority. Aim for about
-about 300 physical source lines per file. Split below 300 when distinct
+300 physical source lines per file. Split below 300 when distinct
 responsibilities can be separated to reduce cognitive load; avoid artificial
 fragmentation. Record responsibility-based exceptions. Canonical rules and
 required artifacts: `docs/collaboration/refactor-autonomy-policy.md`.
