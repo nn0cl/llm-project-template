@@ -18,7 +18,7 @@ human approval overhead.
 
 | Issue | Status | Initial size | Current size | Planning record | Depends on | Blocks | Branch |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| LISS-0030 | in_progress | L | L | AIP-0030-001 | - | - | process/refactor-autonomy-lane |
+| LISS-0030 | done | L | L | AIP-0030-001 | - | - | process/refactor-autonomy-lane |
 
 ## Recommended Order
 
@@ -26,15 +26,15 @@ human approval overhead.
 2. Implement canonical policy and synchronize all affected contract surfaces.
 3. Review effective behavior across supported agents and validate document/CI
    references.
-4. Record final status and same-context process review after merge and final
-   CI; keep delivery evidence in the trace and PR.
+4. Record final status and same-context process review after final CI; keep
+   delivery evidence in the trace and PR.
 
 ## Current Next Issue
 
 - Issue: LISS-0030
-- Reason it remains in progress: PR #45 is open; a follow-up contract mirror
-  correction and final CI run are required before merge.
-- Adjudicator approval needed: none for the already authorized delivery sequence.
+- Issue: none; LISS-0030 is complete.
+- Delivery: PR #45 ready for merge after successful CI on the final head.
+- Adjudicator approval needed: none.
 
 ## Risks
 
@@ -58,6 +58,7 @@ human approval overhead.
 
 ## Process Review
 
-- Outcome: not yet
+- Outcome: status drift and mirror wording issue corrected before merge; Adjudicator agreed to close as corrected with no reusable lesson.
 - Lesson written: no
 - Template-feedback path: none
+- Process review: status drift and mirror typo were corrected before merge; no unresolved operating-contract deviation remains.

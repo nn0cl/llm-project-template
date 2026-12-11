@@ -47,8 +47,10 @@
 - Variance reason: N/A
 - Scope: design and implementation of LISS-0030 process contract
 - Result: policy and contract updates implemented; corrected diff accepted by the
-  Adjudicator on 2026-12-11. Commit `05c4e95` pushed and draft PR #45 opened;
-  initial CI started. A duplicate “about” in the mirror was caught in diff review. Review request: `docs/collaboration/reviews/2026-12-11-refactor-autonomy-lane-adjudicator-review-request.md`
+  Adjudicator on 2026-12-11. Commits `05c4e95` and `47ccde7` pushed to PR #45.
+  CI run #102 passed on `47ccde7`; closing-record CI and PR merge are pending.
+  A duplicate “about” and stale delivery status were caught in diff review and
+  corrected before merge. Review request: `docs/collaboration/reviews/2026-12-11-refactor-autonomy-lane-adjudicator-review-request.md`
 - Attempt boundary: first execution
 - Notes: used existing model/tool capability classes; no new model identifier.
 
@@ -82,7 +84,7 @@
 
 ## Next Safe Action
 
-- Correct the mirror wording and status records, commit/push the follow-up, verify final PR CI, then merge.
+- Commit/push the closure records, verify CI on that exact head, then merge PR #45.
 
 ## Notes
 

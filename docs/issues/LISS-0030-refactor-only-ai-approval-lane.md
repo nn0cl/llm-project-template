@@ -4,7 +4,7 @@
 
 - Local issue ID: LISS-0030
 - GitHub issue: none
-- Status: in_progress
+- Status: done
 - Phase: process-only
 - Type: process / agent contract
 - Priority: high
@@ -53,7 +53,7 @@ exceptions and below-300 splits when they reduce cognitive load.
   explicitly requested responsibility-based splits below 300 when useful.
 - The corrected policy diff, including the 300-line target and below-300 responsibility split rule, was accepted by the Adjudicator on 2026-12-11.
 - Adjudicator authorized local commit, PR/CI, and merge to main on 2026-12-11.
-- Delivery is in progress.
+- Delivery: PR #45 is ready for merge after successful CI on the final PR head.
 - No additional architecture or technology decision is included.
 
 ## Context
@@ -108,10 +108,11 @@ exceptions and below-300 splits when they reduce cognitive load.
 
 - Adjudicator accepted the corrected contract/ADR diff on 2026-12-11.
 - Local template regression: 40/40 passed on base SHA `6bdb8f09c081f9192036a533addfe666efe8ad8b`, dirty tree, macOS 27.2.1 arm64, Python 3.15.2 (focused, not all-blocking).
-- Commit `05c4e95e590ad7f7f73b110cf14b381433b23360` pushed; PR #45 draft CI was running when a mirror typo was found. A follow-up commit and final CI are pending.
+- Commits `05c4e95e590ad7f7f73b110cf14b381433b23360` and `47ccde7ef996a440b1c257b37538165e1360be50` pushed to PR #45. CI run #102 passed on `47ccde7ef996a440b1c257b37538165e1360be50` (all 14 repository-sanity steps succeeded). Final lifecycle-record verification and CI are pending on the closing commit; merge follows their success.
 
 ## Process Review
 
-- Outcome: not yet
+- Outcome: status drift and mirror wording issue corrected before merge; Adjudicator agreed to close as corrected with no reusable lesson.
 - Lesson written: no
 - Template-feedback path: none
+- Process review: status drift and mirror typo were corrected before merge; no unresolved operating-contract deviation remains.
