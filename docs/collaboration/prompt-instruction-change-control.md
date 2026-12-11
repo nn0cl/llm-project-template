@@ -20,6 +20,7 @@ These files are the agent operating contract:
 - `.claude/skills/*/SKILL.md` (byte-identical copy of `.agents/skills/`)
 - `docs/at-tdd/process.md`
 - `docs/collaboration/*.md` (except files under `docs/collaboration/traces/`)
+- `docs/architecture/adr/*.md` (accepted decision records)
 - `docs/templates/*.md`
 - `docs/templates/runtime-routing.toml` (routing defaults and structure budgets)
 

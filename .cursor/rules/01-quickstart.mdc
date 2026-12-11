@@ -42,10 +42,12 @@ chain-of-thought. Root `AGENTS.md` also names this skill; do not duplicate
 the scaffold here.
 
 Scope approval does not authorize architecture or technology selection,
-phase execution, ADR acceptance, or implementation. Review records must state
+phase execution, ADR acceptance, or implementation, except for phase and implementation decisions
+explicitly delegated by a valid refactor-only grant under
+`docs/collaboration/refactor-autonomy-policy.md`. Review records must state
 the approval type, approved scope, current phase, implementation permission,
 and any post-review requirement. A proposed ADR is not implementation
-authorization.
+authorization; the lane cannot accept new architecture or technology choices.
 
 ## Shared operating contract
 

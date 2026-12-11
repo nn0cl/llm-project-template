@@ -20,9 +20,11 @@ Adopt a Adjudicator-centered collaboration scheme.
 
 The human Adjudicator owns:
 
-- phase transition approval.
+- phase transition approval except for the bounded, behavior-preserving
+  refactor-only task grants accepted in ADR 0020.
 - ADR acceptance.
-- review of Phase 1 tests before implementation.
+- review of Phase 1 tests before implementation except when a valid ADR 0020
+  grant delegates that phase decision to the AI.
 - decisions for ambiguous architecture, product, provider, schema, and privacy
   choices.
 
@@ -37,6 +39,13 @@ Agents own:
 
 Use the collaboration templates under `docs/templates/` for design intake,
 handoff, and Adjudicator review.
+
+## Amendment by ADR 0020
+
+ADR 0020 adds a narrow task-local exception: a human may grant one named
+refactor-only task, and the AI may then review and record its phase and
+implementation approvals. The scope, stop conditions, evidence and authority
+limits in ADR 0020 apply. This amendment does not change other approval rules.
 
 ## Consequences
 

@@ -42,6 +42,9 @@ Rules:
   the local/GitHub issue requirement above, but must still go through a PR and
   the CI gate before merging; they must never commit to `main` directly.
 
+A refactor-only grant authorizes no commit, push, PR, or merge by itself;
+follow the ordinary delivery approvals below.
+
 ## Continuous Integration Gate
 
 - a branch must pass CI before it merges into `main` or the trunk branch; do
